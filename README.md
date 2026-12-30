@@ -8,6 +8,8 @@ Turn games, scripts, assets, notes and skills into a searchable library that gro
 
 [**Get Galaxy Vault — Latest release**](https://github.com/theodoros01M/galaxy-vault-releases/releases/latest) • [**Join the Discord community**](https://discord.gg/Ccbb2cuCUu)
 
+New here? [**See the visual download guide**](#download-guide).
+
 **Windows x64** · **Local AI with Ollama** · **Claude & Codex connections** · **Device-bound license**
 
 </div>
@@ -33,6 +35,12 @@ Stop starting every AI conversation from scratch. Build a reusable knowledge lib
   <tr><td width="50%"><strong>City view</strong><br>See your knowledge as a growing city.<br><br><img src="media/city.jpg" alt="Galaxy Vault City view"></td><td width="50%"><strong>Notes and study cards</strong><br>Edit, link and review your knowledge.<br><br><img src="media/notes.jpg" alt="Galaxy Vault notes editor and study card"></td></tr>
   <tr><td width="50%"><strong>Skill Workshop</strong><br>Review suggested improvements before applying them.<br><br><img src="media/skill-workshop.jpg" alt="Galaxy Vault skill improvement review"></td><td width="50%"><strong>AI connections</strong><br>Connect the assistant you already use.<br><br><img src="media/ai-connections.jpg" alt="Galaxy Vault Claude and Codex connection wizard"></td></tr>
 </table>
+
+## Download guide
+
+Open the [latest release page](https://github.com/theodoros01M/galaxy-vault-releases/releases/latest). If **Assets** is collapsed, click it to expand the list. Choose **Galaxy-Vault-Windows-x64.zip** — not either of the automatic **Source code** archives. The version number may change, but the Windows ZIP name stays the same.
+
+![Numbered screenshots: click Get Galaxy Vault — Latest release, then download Galaxy-Vault-Windows-x64.zip under Assets. Do not select Source code.](media/download-guide.jpg)
 
 ## Get started
 
