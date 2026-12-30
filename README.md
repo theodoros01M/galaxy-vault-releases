@@ -42,15 +42,24 @@ Open the [latest release page](https://github.com/theodoros01M/galaxy-vault-rele
 
 ![Numbered screenshots: click Get Galaxy Vault — Latest release, then download Galaxy-Vault-Windows-x64.zip under Assets. Do not select Source code.](media/download-guide.jpg)
 
-## Get started
+![Illustrated file guide: Open Galaxy Vault.exe for normal use; Backup and Update.exe for updates. Actual application icons.](media/launch-and-update-guide.jpg)
 
-1. Open the [latest release page](https://github.com/theodoros01M/galaxy-vault-releases/releases/latest) and download **Galaxy-Vault-Windows-x64.zip** under Assets.
-2. Extract the entire ZIP into a folder you can write to, then run **Open Galaxy Vault.exe**.
-3. Copy your device code and send it **privately** to the Galaxy Vault developer through your purchase or beta ticket in [Discord](https://discord.gg/Ccbb2cuCUu). Paste your individual license into the app to activate it.
+## Get started — first time
+
+1. In Downloads, right-click **Galaxy-Vault-Windows-x64.zip** and click **Extract All**. Choose a writable folder (for example Documents) and click Extract.
+2. Open the extracted folder and double-click **Open Galaxy Vault.exe**. Windows may hide the .exe extension, so look for **Open Galaxy Vault** with the galaxy icon. Keep all files together; do not run the app from inside the ZIP or move just the EXE.
+3. On the activation screen, copy your device code and send it **privately** to the developer in your purchase or beta ticket in [Discord](https://discord.gg/Ccbb2cuCUu). Paste the license you receive and click **Activate**. You normally only need to do this once on the same PC.
 4. Follow the in-app AI setup. Galaxy Vault checks your PC, recommends a suitable local model, and guides you through Ollama setup and model downloads.
 5. Import your first resource and explore the illustrated guide. Connect your preferred AI assistant when ready.
 
-**Already installed?** Open **Backup and Update.exe** → **Check for updates online**. Updates preserve your local library, settings and activation.
+## How to update Galaxy Vault
+
+1. Close Galaxy Vault and any connected AI or editor sessions.
+2. Open the **same extracted Galaxy Vault folder** you already use. Double-click **Backup and Update.exe** (or **Backup and Update** if file extensions are hidden).
+3. Click **Check for updates online**. If an update is available, review it and confirm installation.
+4. When it finishes, open **Open Galaxy Vault.exe** again. Your notes, settings and activation are preserved; you don't need a new license or to download a new ZIP manually.
+
+If the updater says you're already using the latest version, you're all set. Do not delete your existing app folder or vault to install updates.
 
 ## Requirements & safety
 
